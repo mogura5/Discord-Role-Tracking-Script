@@ -1,0 +1,6 @@
+discord_user_id,age,age_role_id,gender,gender_role_id,location,location_role_id
+1001,21,7001,Male,5001,USA,6001
+1003,25,7003,Male,5001,USA,6001
+1004,15,7004,Female,5002,UK,6003
+1005,30,7005,Male,5001,,
+1006,15,,Male,2002,,
